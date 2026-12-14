@@ -1,19 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Fernando, desarrollador junior</title>
-  <desc id="desc">Portada en tonos violeta y azul con tres marcos de imagen superpuestos.</desc>
+  <desc id="desc">Portada en tonos violeta y azul con un editor que muestra código TypeScript.</desc>
   <defs>
     <linearGradient id="background" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#120f25"/>
       <stop offset=".62" stop-color="#211843"/>
       <stop offset="1" stop-color="#172c46"/>
-    </linearGradient>
-    <linearGradient id="art" x1="0" x2="1" y1="0" y2="1">
-      <stop stop-color="#3c2868"/>
-      <stop offset="1" stop-color="#183f64"/>
-    </linearGradient>
-    <linearGradient id="landscape" x1="0" x2="1" y1="0" y2="1">
-      <stop stop-color="#c8a6ff"/>
-      <stop offset="1" stop-color="#56c2e6"/>
     </linearGradient>
     <radialGradient id="glow">
       <stop stop-color="#9d66fa" stop-opacity=".34"/>
@@ -23,29 +15,40 @@
       <path d="M32 0H0V32" fill="none" stroke="#c4b5fd" stroke-opacity=".17"/>
     </pattern>
     <clipPath id="border"><rect width="1200" height="320" rx="25"/></clipPath>
-    <clipPath id="frame"><rect x="789" y="76" width="274" height="169" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#border)">
     <rect width="1200" height="320" fill="url(#background)"/>
     <ellipse cx="940" cy="128" rx="378" ry="230" fill="url(#glow)"/>
     <rect x="720" width="480" height="320" fill="url(#grid)"/>
-    <path d="M72 254H463" stroke="#8e7ac3" stroke-opacity=".5"/>
-    <path d="M72 254H148" stroke="#bf9dfa" stroke-width="2.5"/>
     <g font-family="Segoe UI, Arial, sans-serif">
       <text x="72" y="98" fill="#d7c8ff" font-size="19" font-weight="650" letter-spacing="3">DESARROLLADOR JUNIOR</text>
       <text x="68" y="170" fill="#fff" font-size="77" font-weight="700" letter-spacing="-3">Fernando</text>
       <text x="73" y="222" fill="#e7e1f8" font-size="26">IA aplicada · Generación de imágenes · Desarrollo web</text>
     </g>
-    <rect x="833" y="57" width="241" height="162" rx="17" transform="rotate(11 953 138)" fill="#27254b" stroke="#b6ade9" stroke-opacity=".42"/>
-    <rect x="772" y="86" width="273" height="167" rx="17" transform="rotate(-9 908 170)" fill="#24254c" stroke="#a3bce8" stroke-opacity=".54"/>
-    <g clip-path="url(#frame)">
-      <rect x="789" y="76" width="274" height="169" fill="url(#art)"/>
-      <circle cx="987" cy="123" r="23" fill="#f0d8ff"/>
-      <path d="M779 232 861 138 918 199 956 163 1077 241V255H779Z" fill="url(#landscape)"/>
-      <path d="M790 242 871 194 916 221 971 194 1073 234V250H790Z" fill="#726cce"/>
-      <path d="M792 245 874 226 911 233 968 217 1059 244V254H792Z" fill="#373c81"/>
+    <rect x="783" y="79" width="326" height="182" rx="17" transform="rotate(5 946 170)" fill="#27254b" stroke="#b6ade9" stroke-opacity=".5"/>
+    <rect x="756" y="66" width="336" height="188" rx="15" fill="#13172e" stroke="#b9a7f0" stroke-opacity=".9"/>
+    <path d="M771 66h306a15 15 0 0 1 15 15v25H756V81a15 15 0 0 1 15-15Z" fill="#333058" fill-opacity=".9"/>
+    <path d="M756 106h336M800 111v129" stroke="#a8a2e9" stroke-opacity=".25"/>
+    <g>
+      <circle cx="776" cy="86" r="4" fill="#f4a9c6"/>
+      <circle cx="790" cy="86" r="4" fill="#f5cd97"/>
+      <circle cx="804" cy="86" r="4" fill="#a1d9de"/>
     </g>
-    <rect x="789" y="76" width="274" height="169" rx="14" fill="none" stroke="#d8c4fa" stroke-opacity=".85"/>
-    <path d="M1106 94v24m-12-12h24m-363 117v16m-8-8h16" stroke="#d4c5ff" stroke-width="2" stroke-linecap="round"/>
+    <g font-family="Consolas, Menlo, monospace" font-size="14">
+      <text x="834" y="91" fill="#e4d8ff">perfil.ts</text>
+      <text x="1056" y="91" fill="#9ddbf7" font-size="12">TS</text>
+      <g fill="#a29abb" text-anchor="end" font-size="12">
+        <text x="787" y="134">1</text>
+        <text x="787" y="158">2</text>
+        <text x="787" y="182">3</text>
+        <text x="787" y="206">4</text>
+      </g>
+      <text x="815" y="134" fill="#f1eaff"><tspan fill="#d1b2ff">const</tspan> <tspan fill="#8dd8ff">perfil</tspan> = {</text>
+      <text x="831" y="158" fill="#f1eaff"><tspan fill="#a5cfff">rol</tspan>: <tspan fill="#aee8d9">'Desarrollador junior'</tspan>,</text>
+      <text x="831" y="182" fill="#f1eaff"><tspan fill="#a5cfff">enfoque</tspan>: [<tspan fill="#aee8d9">'IA', 'Web'</tspan>],</text>
+      <text x="815" y="206" fill="#f1eaff">};</text>
+    </g>
+    <path d="M815 222v13" stroke="#c5aaff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1121 94v24m-12-12h24m-394 111v16m-8-8h16" stroke="#d4c5ff" stroke-width="2" stroke-linecap="round"/>
   </g>
 </svg>

@@ -2,21 +2,26 @@
   <img src="assets/profile-banner.svg" alt="Fernando · Desarrollo web, IA aplicada y generación de imágenes" width="100%">
 </p>
 
-# Hola, soy Fernando
+<h1 align="center">Hola, soy Fernando</h1>
 
-Soy **desarrollador junior** y me especializo en el uso de **herramientas de inteligencia artificial** y en la **generación de imágenes**. Aplico la IA al desarrollo web y trabajo con flujos que van desde escribir prompts hasta revisar y seleccionar resultados.
+<p align="center"><strong>Desarrollador junior · Herramientas de IA · Generación de imágenes</strong></p>
 
-### En qué trabajo
+Soy desarrollador junior y me especializo en usar herramientas de inteligencia artificial para crear imágenes y acelerar tareas de desarrollo. Combino la experimentación visual con el desarrollo web y la automatización.
 
-| Área | Qué hago |
-| :--- | :--- |
-| **IA e imágenes** | Diseño prompts, pruebo distintas referencias y reviso los resultados antes de elegir una imagen. |
-| **Desarrollo web** | Construyo interfaces, formularios y reportes con Angular y TypeScript, e integro APIs REST. |
+---
 
-### Proyecto destacado
+## IA generativa y creación visual
 
-**[Sistema de Reservas](https://github.com/feroblescastillo/sistema-reservas)** · Aplicación web para consultar servicios, elegir un horario y reservar sin crear una cuenta. Incluye un panel para administrar la agenda.
+Genero imágenes con inteligencia artificial.
 
-### Herramientas
+## IA aplicada al desarrollo
 
-`Angular` · `TypeScript` · `Git` · `GitHub`
+Uso asistentes de IA para explorar soluciones, entender código existente, depurar errores y documentar cambios. Reviso las sugerencias en el contexto del proyecto y pruebo los cambios antes de integrarlos.
+
+También trabajo con **Python** en flujos de generación y revisión de imágenes. En desarrollo web uso **Angular y TypeScript** para construir interfaces, formularios y reportes conectados a APIs REST.
+
+## Caja de herramientas
+
+**IA y automatización** · OpenAI y Python  
+**Desarrollo web** · Angular, TypeScript y APIs REST  
+**Control de versiones** · Git y GitHub
